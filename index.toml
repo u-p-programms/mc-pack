@@ -1,6 +1,14 @@
 hash-format = "sha256"
 
 [[files]]
+file = "README.md"
+hash = "a0340e2efb875e76ed578263258c8b6ddd8e4e74bea6892078e2294cef08c218"
+
+[[files]]
+file = "config/iris.properties"
+hash = "773a31d50bd5267b102d8a27e1627ef42b145f7fc6dddf0adb999748231fd795"
+
+[[files]]
 file = "mods/aquaculture-2-lava-fishing-addon.pw.toml"
 hash = "f0f9a7d791c8f1d29eb4f95d0ddeca63948ed1c5ec349c4e208a7e8fcc5a95e1"
 metafile = true
