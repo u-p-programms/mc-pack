@@ -1,0 +1,13 @@
+name = "Just Zoom"
+filename = "justzoom_neoforge_3.1.0_MC_26.2.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/iAiqcykM/versions/PhDw3wsh/justzoom_neoforge_3.1.0_MC_26.2.jar"
+hash-format = "sha512"
+hash = "561932d8cc5526ebd7e3fd02ef20ebd375e0237007a7b4878b85770896798c69bf5867b1f59ecdb38fd817a5fcd01cce58b603503fc8efa12bde61767a460d60"
+
+[update]
+[update.modrinth]
+mod-id = "iAiqcykM"
+version = "PhDw3wsh"

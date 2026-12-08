@@ -1,0 +1,13 @@
+name = "Forest Ruins"
+filename = "forest_ruins-1.0.0 Neoforge 26.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/HgZn3gGU/versions/tqXTl03k/forest_ruins-1.0.0%20Neoforge%2026.2.jar"
+hash-format = "sha512"
+hash = "389e27c8ce7ebf538b91986904481a4435b097c282a27d37da5e5d16159e0a6d3afad2113f0fabefaa7ea469c7979a053639d219d8b32eb200050e366da26a8b"
+
+[update]
+[update.modrinth]
+mod-id = "HgZn3gGU"
+version = "tqXTl03k"

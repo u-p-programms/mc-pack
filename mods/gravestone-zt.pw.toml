@@ -1,0 +1,13 @@
+name = "Gravestone ZT"
+filename = "gravestone-26.2-neoforge-1.1.5.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/wFvvng10/versions/gjsJPp9d/gravestone-26.2-neoforge-1.1.5.jar"
+hash-format = "sha512"
+hash = "a74c9af578af38d35ad3e8f5db1632e5eada28a972fe49df2224fef8de27c8b6b989ae9b919179c5c8a812e7d78e5f3ccadc33d94d4d1889a71b78ee8d674b1b"
+
+[update]
+[update.modrinth]
+mod-id = "wFvvng10"
+version = "gjsJPp9d"

@@ -1,0 +1,13 @@
+name = "Aquaculture 2: Lava Fishing Addon"
+filename = "Aquaculture2LavaFishingAddon-26.2-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/CSFxt0U5/versions/rCdHysyU/Aquaculture2LavaFishingAddon-26.2-1.0.0.jar"
+hash-format = "sha512"
+hash = "dbc905e99b84091d23a9f4be2a14ba681657852b0b17f2f758188f797431c443290395c3edeca223014f06225fd6f04e10c667278b38e90898970e57db013323"
+
+[update]
+[update.modrinth]
+mod-id = "CSFxt0U5"
+version = "rCdHysyU"

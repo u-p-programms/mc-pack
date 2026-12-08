@@ -1,0 +1,13 @@
+name = "Architectury API"
+filename = "architectury-neoforge-21.2.14.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/lhGA9TYQ/versions/bpTtIXMw/architectury-neoforge-21.2.14.jar"
+hash-format = "sha512"
+hash = "6c98cba0591b441a3159b78c29e7a38a027730cf73823ee91c31ecaa555f025b36fbec8c65a3f9c149dd12b6e348d2196759ba2d3b4aa414f262583cb622b595"
+
+[update]
+[update.modrinth]
+mod-id = "lhGA9TYQ"
+version = "bpTtIXMw"

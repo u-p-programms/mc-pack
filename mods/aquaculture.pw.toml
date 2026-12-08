@@ -1,0 +1,13 @@
+name = "Aquaculture 2"
+filename = "Aquaculture-26.2-2.10.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Vl1uNAuy/versions/67SfZfwF/Aquaculture-26.2-2.10.2.jar"
+hash-format = "sha512"
+hash = "b50d9126067e47afb419f364dfc086596a2c8c0db6251e3dd730ca6f2a9d5e2c9e5a1eaf87042f33469fbcd28988b066537057e9331bb6d74adc053ea15a33aa"
+
+[update]
+[update.modrinth]
+mod-id = "Vl1uNAuy"
+version = "67SfZfwF"

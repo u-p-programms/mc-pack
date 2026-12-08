@@ -1,0 +1,13 @@
+name = "Zero Lib"
+filename = "zero-lib-26.2-neoforge-1.0.5.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/c8oeXitb/versions/pgIa5iGC/zero-lib-26.2-neoforge-1.0.5.jar"
+hash-format = "sha512"
+hash = "8334f8bbd281f2390d84a26b33e56d2207dc51c0449e40f38879be3cbfe3244372cb18d351014c80e5b5835a29408c5629807356767162988702a8911f1d84d2"
+
+[update]
+[update.modrinth]
+mod-id = "c8oeXitb"
+version = "pgIa5iGC"

@@ -1,0 +1,121 @@
+hash-format = "sha256"
+
+[[files]]
+file = "mods/aquaculture-2-lava-fishing-addon.pw.toml"
+hash = "f0f9a7d791c8f1d29eb4f95d0ddeca63948ed1c5ec349c4e208a7e8fcc5a95e1"
+metafile = true
+
+[[files]]
+file = "mods/aquaculture.pw.toml"
+hash = "a8be8934ce0f12f6d8c245ac49907a483ed8ce165feec0d72385b1af2b539fe5"
+metafile = true
+
+[[files]]
+file = "mods/architectury-api.pw.toml"
+hash = "22086ae0540e22167a054efe6996cef20c08061b994a7dd207587a5a3b39aad7"
+metafile = true
+
+[[files]]
+file = "mods/clientsort.pw.toml"
+hash = "369676a7d9142e15f6d447893c9be7d15667e7954a9171b7226091fd8104828b"
+metafile = true
+
+[[files]]
+file = "mods/cloth-config.pw.toml"
+hash = "2f4aab8106abdbf4482e8a0df58edf298f0359d1fac0e56dd59adfa9906b7d62"
+metafile = true
+
+[[files]]
+file = "mods/complementary-unbound.pw.toml"
+hash = "71ef38dd4b5a0a9b3dda3770150e94b849ba3160010d0d023511e6941aa79e3e"
+metafile = true
+
+[[files]]
+file = "mods/connected-glass.pw.toml"
+hash = "d65ea48942b6129aa4b14f1dd267a50fabc5a2c7f69b056d396f5c0fe4092661"
+metafile = true
+
+[[files]]
+file = "mods/forest-ruins.pw.toml"
+hash = "3d520a7ba53a1477633ac44314960bbe0bbeff492dc331554809e490d2432efc"
+metafile = true
+
+[[files]]
+file = "mods/fusion-connected-textures.pw.toml"
+hash = "b186e5ef2b7cfb684755220e43d83fb41b59ea2dd1448efed7ceab09bc530d22"
+metafile = true
+
+[[files]]
+file = "mods/gravestone-zt.pw.toml"
+hash = "562e370d61e7463f5f86701ff24e385a50f45e7550436e3a58fbba8c4cb2ede6"
+metafile = true
+
+[[files]]
+file = "mods/iris.pw.toml"
+hash = "963514f43dc039eb17887f45aa8038ff8aeb16a14f34aa350d0a713f48212322"
+metafile = true
+
+[[files]]
+file = "mods/jei.pw.toml"
+hash = "cd45de7287571a7b34b6f5c8fc62f818163362c643c457b42144f7fcfc7fdfba"
+metafile = true
+
+[[files]]
+file = "mods/just-zoom.pw.toml"
+hash = "4578e138acbe96fbe41a63d0a8e949fce73ff5446794ed4476ef8dad05b1b1a4"
+metafile = true
+
+[[files]]
+file = "mods/konkrete.pw.toml"
+hash = "4e891d3f343ae3be0923141e638db2d641f450fc2170578cec436d898b358199"
+metafile = true
+
+[[files]]
+file = "mods/lambdynamiclights.pw.toml"
+hash = "a5a49f16c46123806cd53726bf7f99e0a1b250293a4492f695944afc8bd32fb2"
+metafile = true
+
+[[files]]
+file = "mods/mezzconfig.pw.toml"
+hash = "aa07d3505a6dee56f89a2823aefb35317a440be4647a7542d28b416a94922316"
+metafile = true
+
+[[files]]
+file = "mods/sodium.pw.toml"
+hash = "4872e18eafd42dc75a9af8af495d65e83fbba3f56db151a5cf42de9d2543f727"
+metafile = true
+
+[[files]]
+file = "mods/sound-physics-remastered.pw.toml"
+hash = "31516ea929fc0a4bdb86863f92f0748396dc5309a0efe5260e3ea9ba1144bd6a"
+metafile = true
+
+[[files]]
+file = "mods/supermartijn642s-core-lib.pw.toml"
+hash = "3d1c4080a503c828f63ccc41df650b09aff8c7fa82f124bc1a72d600a60df106"
+metafile = true
+
+[[files]]
+file = "mods/travelersbackpack.pw.toml"
+hash = "7b2028af06281c37899a71d7f9d24ee4f441b9324c0ea09377554d26878d15c7"
+metafile = true
+
+[[files]]
+file = "mods/xaeros-minimap.pw.toml"
+hash = "ddb6ad6084cc1ec24f5a4a917145ea60d553cfc8287e9737c8b5fa06e9613995"
+metafile = true
+
+[[files]]
+file = "mods/xaeros-world-map.pw.toml"
+hash = "5ef79cd704d1f61ae361841d7d0baf0042b8213245c04a8e754d2e60c3ae0c1b"
+metafile = true
+
+[[files]]
+file = "mods/zero-lib.pw.toml"
+hash = "f0717aacce20d9491d3d1b6e253f33c0af50d7a9d015bb591ef2e0b56262bc25"
+metafile = true
+
+[[files]]
+file = "shaderpacks/complementary-unbound.pw.toml"
+hash = "71ef38dd4b5a0a9b3dda3770150e94b849ba3160010d0d023511e6941aa79e3e"
+metafile = true

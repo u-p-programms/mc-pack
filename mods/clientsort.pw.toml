@@ -1,0 +1,13 @@
+name = "Client Sort"
+filename = "clientsort-neoforge-3.103.4+26.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/K0AkAin6/versions/IQBGhANQ/clientsort-neoforge-3.103.4%2B26.2.jar"
+hash-format = "sha512"
+hash = "9c2ebe4c0475a2d11f087a68c3dba38321142819fad25d74e5c2bae6f3536a4952ce79e79acea66be34ee1953e1a55ade5f787c2bd726135be946d55f1401ccb"
+
+[update]
+[update.modrinth]
+mod-id = "K0AkAin6"
+version = "IQBGhANQ"
