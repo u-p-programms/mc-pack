@@ -1,0 +1,12 @@
+name = "Balm"
+filename = "balm-neoforge-26.2-26.2.0.10.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/MBAkmtvl/versions/Wtqz0kdH/balm-neoforge-26.2-26.2.0.10.jar"
+hash-format = "sha512"
+hash = "f6dbf843d2b7a349a8cf0e83e7d67ccc3eaea5f6f3c355ea5db435248da99f5b821f1d96da236b34f5c66e8b7baacc9ddac4900d9626eb7276171b8802079f68"
+
+[update.modrinth]
+mod-id = "MBAkmtvl"
+version = "Wtqz0kdH"

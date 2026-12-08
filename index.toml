@@ -7,6 +7,7 @@ hash = "a0340e2efb875e76ed578263258c8b6ddd8e4e74bea6892078e2294cef08c218"
 [[files]]
 file = "config/iris.properties"
 hash = "773a31d50bd5267b102d8a27e1627ef42b145f7fc6dddf0adb999748231fd795"
+preserve = true
 
 [[files]]
 file = "mods/aquaculture-2-lava-fishing-addon.pw.toml"
@@ -21,6 +22,16 @@ metafile = true
 [[files]]
 file = "mods/architectury-api.pw.toml"
 hash = "22086ae0540e22167a054efe6996cef20c08061b994a7dd207587a5a3b39aad7"
+metafile = true
+
+[[files]]
+file = "mods/balm.pw.toml"
+hash = "46b72d1264bff532fe495458f838404d8da6fb557c5a27bb2462d4c34a842aa6"
+metafile = true
+
+[[files]]
+file = "mods/chisels-bits.pw.toml"
+hash = "01d9110236b63b54914f781047a26b907a52ea3ff9c24765563bcece1625224c"
 metafile = true
 
 [[files]]
@@ -41,6 +52,11 @@ metafile = true
 [[files]]
 file = "mods/connected-glass.pw.toml"
 hash = "d65ea48942b6129aa4b14f1dd267a50fabc5a2c7f69b056d396f5c0fe4092661"
+metafile = true
+
+[[files]]
+file = "mods/farmers-delight-26-neo-ver.pw.toml"
+hash = "fb856d63b43b6680f0fa4dbc10d606742e3c5d98bb4b07578bc6696789603a66"
 metafile = true
 
 [[files]]
@@ -101,6 +117,16 @@ metafile = true
 [[files]]
 file = "mods/supermartijn642s-core-lib.pw.toml"
 hash = "3d1c4080a503c828f63ccc41df650b09aff8c7fa82f124bc1a72d600a60df106"
+metafile = true
+
+[[files]]
+file = "mods/trashslot-blacklist.pw.toml"
+hash = "99d05bf0b264ff1e1e0bce8ff98e31d10e247e724c6f0510ea185cd6d3738567"
+metafile = true
+
+[[files]]
+file = "mods/trashslot.pw.toml"
+hash = "4b77a748d07531230179187b41d8a4749a26e03a709852b101437252f7c6adcc"
 metafile = true
 
 [[files]]

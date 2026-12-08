@@ -1,0 +1,12 @@
+name = "TrashSlot Blacklist Addon"
+filename = "trashslotblacklist-neoforge-26.2-1.1.0.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/2i4XY1L7/versions/eWEJqP4h/trashslotblacklist-neoforge-26.2-1.1.0.jar"
+hash-format = "sha512"
+hash = "1c7149ba234be93ee81fedf0f81bdb042680188db923748eb5e2e8383ed6bad58e2594edebbd799c5aaef16e706b67b6959648debf43c48d044449fe775ade7c"
+
+[update.modrinth]
+mod-id = "2i4XY1L7"
+version = "eWEJqP4h"

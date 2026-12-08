@@ -1,0 +1,12 @@
+name = "TrashSlot"
+filename = "trashslot-neoforge-26.2-26.2.0.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/vRYk0bv7/versions/as60MowF/trashslot-neoforge-26.2-26.2.0.3.jar"
+hash-format = "sha512"
+hash = "857aefb29d99863b067ab5af4d214433728fb6f4c38567ac9ca33062221e15ad1fb58f8de1bc486d7a0e396ab02df9d1d9193104e7bcaf7a15115e767e89e511"
+
+[update.modrinth]
+mod-id = "vRYk0bv7"
+version = "as60MowF"

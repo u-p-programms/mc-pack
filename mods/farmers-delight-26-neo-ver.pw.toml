@@ -1,0 +1,12 @@
+name = "Farmer\u0027s Delight 26 Neo Ver"
+filename = "FarmersDelight-26.2-1.3.3-fix8.jar"
+side = "both"
+
+[download]
+mode = "metadata:curseforge"
+hash-format = "sha1"
+hash = "78052ddd8d076674d716529b34cf72a6a3f84448"
+
+[update.curseforge]
+file-id = 9236191
+project-id = 1699768
