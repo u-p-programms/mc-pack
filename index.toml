@@ -109,6 +109,11 @@ hash = "aa07d3505a6dee56f89a2823aefb35317a440be4647a7542d28b416a94922316"
 metafile = true
 
 [[files]]
+file = "mods/simple-voice-chat.pw.toml"
+hash = "9e6d2a8d65f283e7bc0a9fb0676289ae3b2dacf9107be80ae5c2530e112fca98"
+metafile = true
+
+[[files]]
 file = "mods/sodium.pw.toml"
 hash = "4872e18eafd42dc75a9af8af495d65e83fbba3f56db151a5cf42de9d2543f727"
 metafile = true

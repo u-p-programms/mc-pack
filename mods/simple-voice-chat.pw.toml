@@ -1,0 +1,12 @@
+name = "Simple Voice Chat"
+filename = "voicechat-neoforge-2.6.28+26.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/9eGKb6K1/versions/WPCErtHM/voicechat-neoforge-2.6.28%2B26.2.jar"
+hash-format = "sha512"
+hash = "239d37d74ee307cf1117936c25df0c1fed3a2bb635df5e48106650eb4e5a5cc0630334c0e25cc83bc49f29fd65f2a83a4cce4f44df6ffe718cd1aa648ffbe4ce"
+
+[update.modrinth]
+mod-id = "9eGKb6K1"
+version = "WPCErtHM"
